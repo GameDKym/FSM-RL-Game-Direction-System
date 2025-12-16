@@ -1,0 +1,29 @@
+{
+    "Nova": {
+        "checkpoints": [
+            {
+                "steps": 320,
+                "file_path": "results\\test_experiment\\Nova\\Nova-320.onnx",
+                "reward": null,
+                "creation_time": 1747839104.8890285,
+                "auxillary_file_paths": [
+                    "results\\test_experiment\\Nova\\Nova-320.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 320,
+            "file_path": "results\\test_experiment\\Nova.onnx",
+            "reward": null,
+            "creation_time": 1747839104.8890285,
+            "auxillary_file_paths": [
+                "results\\test_experiment\\Nova\\Nova-320.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "1.12.1+cpu"
+    }
+}

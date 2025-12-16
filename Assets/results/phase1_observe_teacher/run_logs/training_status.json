@@ -1,0 +1,68 @@
+{
+    "time_scale": {
+        "lesson_num": 0
+    },
+    "Nova": {
+        "checkpoints": [
+            {
+                "steps": 28802,
+                "file_path": "results\\phase1_observe_teacher\\Nova\\Nova-28802.onnx",
+                "reward": 0.0,
+                "creation_time": 1749568983.1715536,
+                "auxillary_file_paths": [
+                    "results\\phase1_observe_teacher\\Nova\\Nova-28802.pt"
+                ]
+            },
+            {
+                "steps": 70424,
+                "file_path": "results\\phase1_observe_teacher\\Nova\\Nova-70424.onnx",
+                "reward": 0.0,
+                "creation_time": 1749898080.9451952,
+                "auxillary_file_paths": [
+                    "results\\phase1_observe_teacher\\Nova\\Nova-70424.pt"
+                ]
+            },
+            {
+                "steps": 108029,
+                "file_path": "results\\phase1_observe_teacher\\Nova\\Nova-108029.onnx",
+                "reward": 0.0,
+                "creation_time": 1749901553.2836037,
+                "auxillary_file_paths": [
+                    "results\\phase1_observe_teacher\\Nova\\Nova-108029.pt"
+                ]
+            },
+            {
+                "steps": 111037,
+                "file_path": "results\\phase1_observe_teacher\\Nova\\Nova-111037.onnx",
+                "reward": null,
+                "creation_time": 1749905659.3208199,
+                "auxillary_file_paths": [
+                    "results\\phase1_observe_teacher\\Nova\\Nova-111037.pt"
+                ]
+            },
+            {
+                "steps": 114560,
+                "file_path": "results\\phase1_observe_teacher\\Nova\\Nova-114560.onnx",
+                "reward": -0.11221922934055328,
+                "creation_time": 1749905813.2167172,
+                "auxillary_file_paths": [
+                    "results\\phase1_observe_teacher\\Nova\\Nova-114560.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 114560,
+            "file_path": "results\\phase1_observe_teacher\\Nova.onnx",
+            "reward": -0.11221922934055328,
+            "creation_time": 1749905813.2167172,
+            "auxillary_file_paths": [
+                "results\\phase1_observe_teacher\\Nova\\Nova-114560.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "1.12.1+cpu"
+    }
+}

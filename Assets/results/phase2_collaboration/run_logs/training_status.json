@@ -1,0 +1,32 @@
+{
+    "time_scale": {
+        "lesson_num": 0
+    },
+    "Nova": {
+        "checkpoints": [
+            {
+                "steps": 44329,
+                "file_path": "results\\phase2_collaboration\\Nova\\Nova-44329.onnx",
+                "reward": -0.0003333333491658171,
+                "creation_time": 1749911083.275709,
+                "auxillary_file_paths": [
+                    "results\\phase2_collaboration\\Nova\\Nova-44329.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 44329,
+            "file_path": "results\\phase2_collaboration\\Nova.onnx",
+            "reward": -0.0003333333491658171,
+            "creation_time": 1749911083.275709,
+            "auxillary_file_paths": [
+                "results\\phase2_collaboration\\Nova\\Nova-44329.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "1.12.1+cpu"
+    }
+}

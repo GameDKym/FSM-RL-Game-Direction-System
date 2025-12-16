@@ -1,0 +1,59 @@
+{
+    "time_scale": {
+        "lesson_num": 0
+    },
+    "Nova": {
+        "checkpoints": [
+            {
+                "steps": 30395,
+                "file_path": "results\\phase2_Learn_From_Teacher\\Nova\\Nova-30395.onnx",
+                "reward": -0.0002500000118743628,
+                "creation_time": 1750257870.3317633,
+                "auxillary_file_paths": [
+                    "results\\phase2_Learn_From_Teacher\\Nova\\Nova-30395.pt"
+                ]
+            },
+            {
+                "steps": 39314,
+                "file_path": "results\\phase2_Learn_From_Teacher\\Nova\\Nova-39314.onnx",
+                "reward": -0.0003333333491658171,
+                "creation_time": 1750290561.6656578,
+                "auxillary_file_paths": [
+                    "results\\phase2_Learn_From_Teacher\\Nova\\Nova-39314.pt"
+                ]
+            },
+            {
+                "steps": 133240,
+                "file_path": "results\\phase2_Learn_From_Teacher\\Nova\\Nova-133240.onnx",
+                "reward": -0.0002500000118743628,
+                "creation_time": 1750292853.7791722,
+                "auxillary_file_paths": [
+                    "results\\phase2_Learn_From_Teacher\\Nova\\Nova-133240.pt"
+                ]
+            },
+            {
+                "steps": 161718,
+                "file_path": "results\\phase2_Learn_From_Teacher\\Nova\\Nova-161718.onnx",
+                "reward": 0.125,
+                "creation_time": 1750293877.6470692,
+                "auxillary_file_paths": [
+                    "results\\phase2_Learn_From_Teacher\\Nova\\Nova-161718.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 161718,
+            "file_path": "results\\phase2_Learn_From_Teacher\\Nova.onnx",
+            "reward": 0.125,
+            "creation_time": 1750293877.6470692,
+            "auxillary_file_paths": [
+                "results\\phase2_Learn_From_Teacher\\Nova\\Nova-161718.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "1.12.1+cpu"
+    }
+}
