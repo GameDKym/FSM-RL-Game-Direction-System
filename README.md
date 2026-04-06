@@ -235,31 +235,11 @@ This project was conducted as part of undergraduate research at:
 3. **Practical Implementation**: Working system in commercial game genre (Vampire Survivors-like)
 4. **Open Source**: Reproducible research with public code and data
 
-## 🔬 Future Work
-
-- [ ] Extend to more game genres
-- [ ] Compare with pure RL baseline (no FSM)
-- [ ] Real-time player feedback integration
-- [ ] Multi-agent collaborative direction
-- [ ] Transfer learning to different games
-
 ## 📚 Related Work
 
 - Unity ML-Agents: https://github.com/Unity-Technologies/ml-agents
 - PPO Algorithm: https://arxiv.org/abs/1707.06347
 - Vampire Survivors: https://poncle.itch.io/vampire-survivors
-
-## 📄 License
-
-MIT License - Feel free to use for research and educational purposes.
-
-## 👤 Contact
-
-- **Author**: KimYongMin
-- **University**: Gunsan University, Computer Software (4th Year)
-- **Project**: Undergraduate Research Project
-- **GitHub**: [Your GitHub Profile]
-- **Email**: [Your Email]
 
 ## 🙏 Acknowledgments
 
